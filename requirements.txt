@@ -1,0 +1,8 @@
+requests
+sqlalchemy
+fastapi
+python-jose
+bcrypt
+passlib
+pymongo
+
